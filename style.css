@@ -1,0 +1,193 @@
+/* estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #e6f3ff; /* azul muy claro */
+    color: #333;
+}
+
+/* titulo principal */
+h1 {
+    color: #ff9966; /* naranja claro */
+    text-align: center;
+    margin-bottom: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #4da6ff; /* azul claro */
+    text-align: center;
+    margin: 30px 0 20px 0;
+}
+
+/* estilos del formulario */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    border: 3px solid #ff9966; /* borde naranja claro */
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #4da6ff; /* azul claro */
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #b3d9ff; /* azul muy claro */
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #ff9966; /* naranja claro cuando se enfoca */
+    box-shadow: 0 0 5px rgba(255, 153, 102, 0.3);
+}
+
+textarea {
+    resize: vertical;
+    height: 80px;
+}
+
+/* boton del formulario */
+button[type="submit"] {
+    background-color: #ff9966; /* naranja claro */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #ff8533; /* naranja un poco mas oscuro */
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* separador */
+hr {
+    border: none;
+    height: 3px;
+    background-color: #b3d9ff; /* azul claro */
+    margin: 30px 0;
+    border-radius: 2px;
+}
+
+/* contenedor de posts */
+#postsContainer {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* estilos de cada post */
+#postsContainer > div {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-left: 5px solid #4da6ff; /* borde azul claro */
+}
+
+#postsContainer img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #b3d9ff; /* borde azul claro */
+}
+
+#postsContainer h3 {
+    color: #4da6ff; /* azul claro */
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+#postsContainer p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* boton eliminar */
+#postsContainer button {
+    background-color: #ff6b6b; /* rojo suave */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#postsContainer button:hover {
+    background-color: #ff5252; /* rojo un poco mas oscuro */
+    transform: translateY(-1px);
+    transition: all 0.3s ease;
+}
+
+/* mensaje cuando no hay posts */
+#postsContainer p:only-child {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 40px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* efectos de hover y animaciones */
+form, #postsContainer > div {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+form:hover, #postsContainer > div:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* responsive para moviles */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    form {
+        margin: 0 0 20px 0;
+        padding: 20px;
+    }
+    
+    #postsContainer img {
+        max-width: 100%;
+    }
+    
+    h1 {
+        font-size: 24px;
+        padding: 15px;
+    }
+}

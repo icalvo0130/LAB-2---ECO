@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAB 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>crear nuevo post</h1>
+    
+    <!-- formulario para crear posts -->
+    <form id="postForm">
+        <div>
+            <label for="imageUrl">url de la imagen:</label>
+            <input type="url" id="imageUrl" name="imageUrl" required>
+        </div>
+        
+        <div>
+            <label for="title">titulo:</label>
+            <input type="text" id="title" name="title" required>
+        </div>
+        
+        <div>
+            <label for="description">descripcion:</label>
+            <textarea id="description" name="description" required></textarea>
+        </div>
+        
+        <button type="submit">crear post</button>
+    </form>
+
+    <hr>
+
+    <h2>lista de posts</h2>
+    
+    <!-- contenedor donde se van a mostrar los posts -->
+    <div id="postsContainer">
+        <!-- aqui se van a cargar los posts dinamicamente -->
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
